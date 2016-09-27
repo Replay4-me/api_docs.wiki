@@ -1,5 +1,3 @@
-# Replay4.me
-
 ### Instruções para utilização das API's da Replay4.me
 
 ### Tópicos
