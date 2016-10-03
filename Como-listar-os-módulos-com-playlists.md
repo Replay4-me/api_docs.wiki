@@ -44,10 +44,6 @@ https://api.replay4.me/api/modules
                             <td>Acesso negado</td>
                         </tr>
                         <tr>
-                            <td>404</td>
-                            <td>Módulo não encontrado</td>
-                        </tr>
-                        <tr>
                             <td>412</td>
                             <td>(Parametros incompletos)</td>
                         </tr>
