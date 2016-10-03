@@ -7,4 +7,4 @@
 3. [Como listar somente os módulos](https://github.com/Replay4-me/api_docs/wiki/3.-Como-listar-somente-os-m%C3%B3dulos)
 4. [Como listar as playlists](https://github.com/Replay4-me/api_docs/wiki/4.-Como-listar-as-playlists)
 5. [Como exibir o conteúdo](https://github.com/Replay4-me/api_docs/wiki/5.-Como-exibir-o-conte%C3%BAdo)
-6. [Como listar os módulos com playlists](https://github.com/Replay4-me/api_docs/wiki/https://github.com/Replay4-me/api_docs/wiki/6.-Como-listar-os-m%C3%B3dulos-com-playlists)
+6. [Como listar os módulos com playlists](https://github.com/Replay4-me/api_docs/wiki/6.-Como-listar-os-m%C3%B3dulos-com-playlists)
